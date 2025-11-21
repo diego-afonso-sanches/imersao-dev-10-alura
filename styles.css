@@ -5,7 +5,7 @@
 }
 
 :root {
-    --primary-color: #a7f88a; /* Cor primária (azul claro) */
+    --primary-color: #a7f88a; /* Cor primária (verde claro) */
     --secondary-color: #e8eaed; /* Cor secundária (cinza claro) */
     --tertiary-color: #9aa0a6; /* Cor terciária (cinza médio) */
     --bg-color: #202423; /* Cor de fundo (cinza escuro) */
@@ -237,4 +237,5 @@ article a:hover {
     button { /* Estilos para o botão em telas muito pequenas */
         margin-top: 1rem; /* Adiciona margem no topo */
     }
+
 }
